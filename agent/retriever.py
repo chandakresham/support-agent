@@ -1,5 +1,3 @@
-#  Retriever (FAISS)
-
 import faiss
 import os
 import numpy as np
