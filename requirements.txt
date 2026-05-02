@@ -1,0 +1,6 @@
+openai
+boto3
+faiss-cpu
+pandas
+numpy
+sentence-transformers
