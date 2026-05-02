@@ -1,4 +1,4 @@
-# Support Triage AI Agent
+# Multi-Domain Support Triage AI Agent
 
 ## Overview
 This project implements a terminal-based AI agent that:
